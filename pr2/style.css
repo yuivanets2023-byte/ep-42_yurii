@@ -89,7 +89,7 @@ body {
 }
 
 .hero-content h1 {
-    font-family:;
+    font-family: var(--font-family);
     font-weight: 600;
     font-size: 8rem;
     line-height: 113%;
