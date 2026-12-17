@@ -52,14 +52,15 @@ header#featured_container {
     display: flex;
     flex-direction: column;
     width: 100%;
-    background-color: $primary-color;
+    background:
+        linear-gradient(rgba($primary-color, 0.72), rgba($primary-color, 0.88)),
+        url("../assets/1.jpg") center / cover no-repeat;
 
     .featured-header {
         display: flex;
         justify-content: center;
         align-items: center;
-        padding: 28px 20px 20px;
-        background: linear-gradient(135deg, $primary-color 0%, $secondary-color 100%);
+        padding: 90px 20px 70px;
         border-bottom: 3px solid $accent-color;
 
         .featured-title {
@@ -68,6 +69,7 @@ header#featured_container {
             color: $white;
             text-align: center;
             letter-spacing: 0.5px;
+            text-shadow: 0 2px 6px rgba(0, 0, 0, 0.45);
 
             @include respond-to(tablet) {
                 font-size: $font-size-title-lg;
@@ -97,11 +99,11 @@ header#featured_container {
             transition: color 0.3s ease, background-color 0.3s ease;
 
             &:nth-child(odd) {
-                background-color: $secondary-color;
+                background-color: rgba($secondary-color, 0.88);
             }
 
             &:nth-child(even) {
-                background-color: $primary-color;
+                background-color: rgba($primary-color, 0.88);
             }
 
             &:hover {
